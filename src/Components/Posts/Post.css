@@ -1,0 +1,174 @@
+.moreView {
+  margin: 20px auto;
+  padding: 30px;
+  max-width: 1200px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.7) 100%);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.heading :first-child {
+  font-size: 28px;
+  color: #333;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.heading :last-child {
+  font-size: 16px;
+  color: #667eea;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  background: rgba(102, 126, 234, 0.1);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.heading :last-child:hover {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.recommendations .cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.moreView .cards {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 10px 0;
+  scroll-behavior: smooth;
+}
+
+.moreView .cards::-webkit-scrollbar {
+  height: 6px;
+}
+
+.moreView .cards::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 3px;
+}
+
+.moreView .cards::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 3px;
+}
+
+.recommendations {
+  margin: 20px auto;
+  max-width: 1200px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.7) 100%);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.recommendations .heading span {
+  font-size: 28px;
+  color: #333;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.postParentDiv {
+  padding: 0;
+  background: transparent;
+}
+
+.fresh-recomendation-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.fresh-recomendation-card {
+  flex: 1;
+  min-width: 250px;
+  max-width: 300px;
+  margin-bottom: 20px;
+}
+
+.quick-menu-cards {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 10px 0;
+  scroll-behavior: smooth;
+}
+
+.quick-menu-cards::-webkit-scrollbar {
+  height: 6px;
+}
+
+.quick-menu-cards::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 3px;
+}
+
+.quick-menu-cards::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 3px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .moreView,
+  .recommendations {
+    margin: 15px;
+    padding: 20px;
+  }
+  
+  .heading :first-child,
+  .recommendations .heading span {
+    font-size: 24px;
+  }
+  
+  .fresh-recomendation-card {
+    min-width: 200px;
+    max-width: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .moreView,
+  .recommendations {
+    margin: 10px;
+    padding: 15px;
+  }
+  
+  .heading :first-child,
+  .recommendations .heading span {
+    font-size: 20px;
+  }
+  
+  .fresh-recomendation-card {
+    min-width: 150px;
+    max-width: 200px;
+  }
+}
